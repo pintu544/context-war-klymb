@@ -1,5 +1,7 @@
 # Context War
 
+**Live demo:** https://context-war-klymb.vercel.app
+
 A deterministic, minimal-proof eligibility agent built for Klymb Vibe Code Problem 1. It compares final policy requirements with supported student facts, then returns a decision and the smallest useful set of document IDs. The interface labels all demo records as fictional.
 
 ## Run locally
